@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocuMind AI - PDF Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #111c32;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px 55px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 28px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 50px 8%;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            width: 280px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+            background: #111c32;
+            margin-top: 50px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">DocuMind AI</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Chat with Your <span>PDF Documents</span></h1>
+
+        <p>
+            Welcome to DocuMind AI!<br>
+            An AI-powered PDF Question Answering Assistant.<br>
+            Upload your document and ask questions easily.
+        </p>
+
+        <a href="#features" class="btn">Explore Features</a>
+    </section>
+
+    <section class="features" id="features">
+
+        <div class="card">
+            <h2>📄 PDF Upload</h2>
+            <p>Upload PDF documents and extract their text content easily.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤖 AI Assistant</h2>
+            <p>Ask questions and get intelligent answers using an AI language model.</p>
+        </div>
+
+        <div class="card">
+            <h2>🔍 Smart Search</h2>
+            <p>Find relevant information from your PDF using vector search.</p>
+        </div>
+
+    </section>
+
+    <section class="hero" id="about">
+        <h1>About <span>DocuMind AI</span></h1>
+        <p>
+            DocuMind AI uses Large Language Models,
+            text embeddings and FAISS vector search
+            to answer questions from PDF documents.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 DocuMind AI | AI-Powered PDF Assistant</p>
+        <p>Developed by Roseni M L</p>
+    </footer>
+
+</body>
+</html>
